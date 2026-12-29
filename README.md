@@ -6,7 +6,12 @@
    ```bash
    conda create -n eng-ws python=3.11 -y
    conda activate eng-ws
-
+   ```
+3. Install dependencies and register Jupyter kernel:
+   ```bash
+   conda install numpy pandas matplotlib ipykernel -y
+   python -m ipykernel install --user --name eng-ws --display-name "Python (eng-ws)"
+   ```
 ## Impact of AI Across Software Development Stages
 - **Planning & Requirements:** Accelerates drafting acceptance criteria, edge cases, and task breakdowns; requires human scoping to avoid over-engineering.
 - **Architecture & Design:** Useful for comparing patterns and trade-offs quickly, though system boundaries and security constraints still need manual review.
